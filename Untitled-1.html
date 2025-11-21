@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scorch & Screams - Homepage</title>
+    <!-- Load Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Google Fonts for the aesthetic --><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Colors and Fonts */
+        :root {
+            --color-cream: #F8F3EC; 
+            --color-maroon: #8B454E; 
+            --color-dark-maroon: #6A2D33; 
+        }
+
+        .bg-cream { background-color: var(--color-cream); }
+        .text-maroon { color: var(--color-maroon); }
+        .bg-maroon { background-color: var(--color-maroon); }
+        .border-maroon { border-color: var(--color-maroon); }
+        .bg-dark-maroon { background-color: var(--color-dark-maroon); }
+        
+        /* Set navigation text color to Cream */
+        .text-cream { color: var(--color-cream); }
+        /* Define Dark Maroon text class */
+        .text-dark-maroon { color: var(--color-dark-maroon); }
+
+        /* Font styles */
+        .font-script { font-family: 'Great Vibes', cursive; }
+        .font-elegant { font-family: 'Playfair Display', serif; }
+
+        /* Custom decoration for the main title */
+        .title-container::before {
+            content: "\2765";
+            font-size: 2.5rem;
+            line-height: 1;
+            display: block;
+            margin: 0 auto 0.5rem;
+        }
+
+        /* Specific style for the section divider/curtain-like elements */
+        .curtain-divider {
+            height: 50px;
+            background-color: var(--color-dark-maroon);
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+            box-shadow: inset 0 -10px 15px rgba(0,0,0,0.3);
+            position: relative;
+        }
+
+        /* Style for the button background/hover effect */
+        .btn-maroon {
+            background-color: var(--color-maroon);
+            color: white;
+            padding: 0.75rem 2rem;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            transition: background-color 0.3s, transform 0.1s;
+        }
+        .btn-maroon:hover {
+            background-color: #A0525C;
+            transform: translateY(-1px);
+        }
+        
+        /* Utility class for background image slots */
+        .background-image-slot {
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            /* Placeholder styles for visualization */
+            border: 4px dashed var(--color-maroon); 
+            background-color: #FEEEEE;
+        }
+        
+        /* Removed .tv-container and .tv-screen-content styles as they are now part of the background image */
+        
+    </style>
+</head>
+<body class="bg-cream font-elegant flex flex-col">
+
+    <!-- HEADER SECTION --><header class="w-full pt-0 pb-12">
+        
+        <!-- Navigation Bar with Dark Maroon Background --><div class="bg-dark-maroon rounded-t-xl shadow-lg">
+            <nav class="container mx-auto px-4 md:px-8 py-3">
+                <!-- Navigation links set to TEXT-CREAM -->
+                <ul class="flex justify-center flex-wrap space-x-4 md:space-x-8 text-lg font-medium text-cream">
+                    <li><a href="#page-6" class="hover:underline p-1 rounded transition duration-200">Promotional Plan</a></li>
+                    <li><a href="#page-5" class="hover:underline p-1 rounded transition duration-200">Layout</a></li>
+                    <li><a href="#page-3" class="hover:underline p-1 rounded transition duration-200">Content</a></li>
+                    <!-- Home Link is underlined and bolded in CREAM -->
+                    <li><a id="home" href="#page-1" class="underline underline-offset-4 decoration-2 decoration-cream p-1 rounded transition duration-200 font-bold">Home</a></li>
+                    <li><a href="#page-2" class="hover:underline p-1 rounded transition duration-200">About us</a></li>
+                    <li><a href="#page-4" class="hover:underline p-1 rounded transition duration-200">Platform</a></li>
+                    <li><a href="#page-7" class="hover:underline p-1 rounded transition duration-200">Materials</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- Main Title / Logo (KEPT MAROON for contrast on light background) --><div class="text-center mt-6 title-container text-maroon">
+            <h1 class="font-script text-6xl md:text-8xl select-none">Scorch & Screams</h1>
+        </div>
+        
+        <!-- Divider Line --><div class="border-b border-gray-300 mt-4"></div>
+    </header>
+
+    <!-- PAGE 1: MAIN BACKGROUND IMAGE SLOT (Full Width) --><main class="container mx-auto p-0 md:p-0">
+        <!-- *************************************************************** --><!-- *** TO ADD YOUR IMAGE: REPLACE THE DUMMY URL IN THE STYLE ATTRIBUTE BELOW *** --><!-- *************************************************************** --><section 
+            id="page-1" 
+            class="border-y-4 border-maroon w-full h-auto min-h-[500px] relative overflow-hidden flex items-center justify-center background-image-slot"
+            style="background-image: url('https://scontent.fmnl9-3.fna.fbcdn.net/v/t1.15752-9/582261693_24939466635695592_5010097678743634497_n.png?_nc_cat=100&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeEDdI2rmQm5Pq4VUGLwj6A0x2TCphhhxcXHZMKmGGHFxbshwwWWoOfFUeVIPJlRwasvxlJ8CwM4lRo1kwENksTI&_nc_ohc=nwiITlGlriUQ7kNvwGT3Pkc&_nc_oc=AdllbasPzu9gIae8E7ooaAUKIZP30l0gtdqvHts8VI7PfKZ-sjAJ7Pyv_Qe5NtWbemc&_nc_zt=23&_nc_ht=scontent.fmnl9-3.fna&oh=03_Q7cD3wFw-l1RiwX3Mixjin-u5Hzcbh7ixp-5Aqvb3AFj5Q5BFw&oe=6947A713');"
+        >
+            
+            <!-- Central Content Container for Page 1 --><div class="bg-cream/80 p-10 rounded-xl shadow-2xl text-center max-w-xl mx-auto relative z-10 border border-maroon">
+                <!-- IMPORTANT READABILITY CHANGE: Setting title back to MAROON because cream text on cream background is invisible --><h2 class="font-script text-6xl text-maroon mb-4">Spice Up Your Screams</h2>
+                <!-- IMPORTANT READABILITY CHANGE: Setting body text back to MAROON -->
+                <!-- The text inside this light box will be dark for readability, as requested previously for the main page title. -->
+                <p class="font-elegant text-lg text-maroon">
+                    Welcome to the perfect mix of spooky and spicy! Get ready for thrilling Roblox horror gameplay paired with fiery fun. Join us for scares, laughs, and heat in every stream—letht's light up the night together!
+                </p>
+            </div>
+            
+        </section>
+    </main>
+
+    <!-- SEE MORE BUTTON (MANDATORY element) --><div class="w-full py-12 text-center">
+        <a href="#page-2" 
+           class="inline-block px-8 py-3 rounded shadow-lg bg-maroon text-white font-semibold tracking-wider uppercase transition duration-300 hover:bg-red-800 focus:outline-none focus:ring-4 focus:ring-maroon/50 focus:ring-opacity-50">
+            See more
+        </a>
+    </div>
+
+    <!-- PAGE 2: SECOND CONTENT SECTION (Below See More) --><section id="page-2" class="w-full bg-cream border-t border-gray-300 pt-8">
+        
+        <!-- Background Image Slot for Page 2 (NOW WITH min-h-screen for full height) --><!-- *************************************************************** --><!-- *** TO ADD YOUR IMAGE: REPLACE THE DUMMY URL IN THE STYLE ATTRIBUTE BELOW *** --><!-- *************************************************************** --><div 
+            id="bg-slot-page2" 
+            class="relative w-full min-h-screen py-16 background-image-slot"
+            style="background-image: url('https://scontent.fmnl9-3.fna.fbcdn.net/v/t1.15752-9/582292933_1625173898850194_7628330405616499521_n.png?_nc_cat=102&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeFpyjZQbapAwskwuK4Oxq6FGfNxrhA_pwAZ83GuED-nAOkyTqeojpopnbwlGiyyEjLEy_0iL_XU5PDYpwwMtKsg&_nc_ohc=jid6Gz_fRTsQ7kNvwFhN1aC&_nc_oc=AdlitS7ZBfmRasuj0Ow5zjmRSbFIrj0b280YYoxAEnBueGTYViNgTauhTXWjxAh7y3A&_nc_zt=23&_nc_ht=scontent.fmnl9-3.fna&oh=03_Q7cD3wEPfP1im3AstLtkTVBN_TGFUKWlUKXwkcfkl1qqt-wziA&oe=6947A8A5');"
+        >
+            
+            <!-- Content Container (Similar to the original image's layout, clearly above the placeholder) --><div class="container mx-auto px-4 md:px-8 relative z-10 p-8 rounded-xl shadow-lg border border-maroon">
+                
+                <!-- TITLE OVER DARK BACKGROUND - KEPT CREAM --><h2 class="font-script text-6xl md:text-7xl mb-12 text-center text-cream">Welcome to our Studio!</h2>
+
+                <div class="grid md:grid-cols-2 gap-10 items-start">
+                    
+                    <!-- LEFT COLUMN: Intro Text and Button --><div class="space-y-6">
+                        <!-- INTRO TEXT OVER DARK BACKGROUND - KEPT CREAM --><p class="font-elegant text-3xl font-semibold leading-relaxed text-cream">
+                            "Every Bite Gets HotTER... and Scarier! | Spicy Horror Stream"
+                        </p>
+                        
+                        <!-- Links to the "Our Content" details section at the bottom of Page 2 --><a href="#our-content-details" class="inline-block mt-4 btn-maroon">
+                            Our Content
+                        </a>
+                    </div>
+
+                    <!-- RIGHT COLUMN: Detailed Text Blocks (Inside the cream overlay box) --><div class="space-y-6 text-lg">
+                        
+                        <!-- TEXT INSIDE LIGHT BOX - SET TO TEXT-CREAM FOR BEIGE APPEARANCE (Low Contrast) -->
+                        <div class="p-4 border-l-4 border-maroon bg-cream/90 rounded-lg shadow-inner text-cream">
+                            <p>
+                                Join Group 4 of A07-10-1, Shan, Fernandez, Francisco Emile, Estillore, Gabotero, and Galdenes, as they dive into a chilling horror game livestream on ROBLOX via OBS Studio, streamed on Facebook. Watch as the group tackles games like Mimic, Apeirophobia, DOORS, The Intruder, and Pressure while keeping their courage and taste buds tested!
+                            </p>
+                        </div>
+
+                        <!-- TEXT INSIDE LIGHT BOX - SET TO TEXT-CREAM FOR BEIGE APPEARANCE (Low Contrast) -->
+                        <div class="p-4 border-l-4 border-maroon bg-cream/90 rounded-lg shadow-inner text-cream">
+                            <p class="font-bold">The twist?</p>
+                            <p>
+                                Every time a member dies in the game, they must spin the Wheel of Spicy Foods, featuring fiery treats like Buldak Carbonara, Chili, Spicy Chips, Spicy Seomai, and Spicy Wings. Will they survive the scares... and the heat?
+                            </p>
+                        </div>
+
+                        <!-- TEXT INSIDE LIGHT BOX - SET TO TEXT-CREAM FOR BEIGE APPEARANCE (Low Contrast) -->
+                        <div class="p-4 border-l-4 border-maroon bg-cream/90 rounded-lg shadow-inner text-cream">
+                            <p>
+                                This stream promises teamwork, humor, friendship, and nonstop entertainment for viewers. Perfect for those who love games, laughs, and a little spice in their life!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- PAGE 3: BOTTOM DETAILS (Our Content/Our Platform) - FINAL ADJUSTMENTS --><section id="page-3" class="w-full relative overflow-hidden min-h-screen flex items-center justify-center pt-16 pb-24">
+        
+        <!-- *************************************************************** --><!-- *** PAGE 3: SINGLE BACKGROUND IMAGE SLOT (INSERT YOUR LINK HERE) *** --><!-- *************************************************************** --><div 
+            class="absolute inset-0 background-image-slot"
+            style="background-image: url('https://scontent.fmnl9-4.fna.fbcdn.net/v/t1.15752-9/582295153_1434236718112455_2847663429178928002_n.png?_nc_cat=106&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeEIjh1lywKFPU1G8KGmsoKBT8QPZ8oEPjtPxA9nygQ-O8v1uBkC4r9aIStYStMXTl35qPnkS7AiIXrLYan7MBzs&_nc_ohc=QA1GuXLhWQIQ7kNvwFXjt3n&_nc_oc=AdkasuCQDP1JRK11ZBplqY7mDIEzSRI4zIs6udNNNh9JBZ1CLzPoZVLRyKwzx-wlTcE&_nc_zt=23&_nc_ht=scontent.fmnl9-4.fna&oh=03_Q7cD3wG_wpxqdqQHSjkklw4tPCfY42VPdImfKIKoM49Gi2psQw&oe=69478E4F');" 
+        ></div>
+
+        <div class="container mx-auto px-4 md:px-8 relative z-10">
+            <div class="grid md:grid-cols-2 gap-10 items-center justify-center">
+                
+                <!-- LEFT COLUMN: "Our Platform" button --><div class="flex flex-col items-center justify-center relative h-[400px] order-2 md:order-1">
+                    <!-- Adjusted button position: Increased negative translate to shift further left --><div class="w-full max-w-sm mx-auto pt-24 md:pt-32 flex justify-center -translate-x-28 md:-translate-x-36">
+                         <a href="#page-4" class="inline-block btn-maroon text-lg">
+                            Our Platform
+                         </a>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN: Our Content Text Block (Inside a cream overlay box) --><div id="our-content-details" class="space-y-6 bg-cream/90 p-8 rounded-lg shadow-xl border border-maroon order-1 md:order-2">
+                    <!-- TITLE OVER DARK BACKGROUND - KEPT MAROON for the elegant script font -->
+                    <h3 class="font-script text-5xl mb-4 text-white">Our Content</h3>
+                    
+                    <!-- TEXT INSIDE LIGHT BOX - SET TO TEXT-CREAM FOR BEIGE APPEARANCE (Low Contrast) -->
+                    <p class="text-lg text-cream">
+                        Get ready for a unique livestream with Group 4 of A07-10-1! Watch them tackle spine-chilling Roblox horror games live on Facebook, and face fiery punishments from the Wheel of Spicy Foods, including Buldak Carbonara, Spicy Wings, and more every time they lose a life!
+                    </p>
+                    <!-- TEXT INSIDE LIGHT BOX - SET TO TEXT-CREAM FOR BEIGE APPEARANCE (Low Contrast) -->
+                    <p class="text-lg text-cream">
+                        With a runtime of 60-90 minutes, this livestream is packed with entertainment, suspense, and plenty of spicy surprises for viewers!
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- PAGE 4: SIMPLE BACKGROUND IMAGE SLOT with Button to Page 5 -->
+    <section 
+        id="page-4" 
+        class="w-full relative overflow-hidden min-h-screen flex items-center justify-start p-8 background-image-slot"
+        style="background-image: url('https://scontent.fmnl9-2.fna.fbcdn.net/v/t1.15752-9/582410599_1242586864328575_216364776311771233_n.png?_nc_cat=101&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeGwh0RMI-7Oght7sTHmLn3sJ3kh_bAqFy4neSH9sCoXLlHot9S-xKtczyZQXJRhJUHGdKUQYicZmsYLR19TRw7J&_nc_ohc=lfNZKAiT2VIQ7kNvwGMeHwl&_nc_oc=AdnHP34xBMSYqPau5PjCAnTRvbI4HobHSUZ_ovyFipiOJ74uR22e8MsI9rpxjPTaijg&_nc_zt=23&_nc_ht=scontent.fmnl9-2.fna&oh=03_Q7cD3wG9EoZ0AbhbEFnF_p9gDC3cJj9O3ybB1evjVTPIhBKN3g&oe=6947724D');"
+    >
+        <!-- The button is placed inside a container that controls its horizontal alignment (justify-start) 
+             and increased padding (px-24) to move it further right. -->
+        <div class="relative z-10 p-4 rounded-xl px-24">
+            <!-- Updated link to point to Page 5 -->
+            <a href="#page-5" class="btn-maroon text-xl bg-cream text-maroon hover:bg-gray-100 border border-maroon">
+                Our Layout
+            </a>
+        </div>
+    </section>
+
+    <!-- PAGE 5: SIMPLE BACKGROUND IMAGE SLOT with Button in Bottom Right -->
+    <section 
+        id="page-5" 
+        class="w-full relative overflow-hidden min-h-screen flex items-end justify-end p-8 background-image-slot"
+        style="background-image: url('https://scontent.fmnl9-2.fna.fbcdn.net/v/t1.15752-9/582152568_857058153519963_1097353846996851468_n.png?_nc_cat=101&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeG3Sdu5_K-s5j7kixCISsdW6BDd_HMS66_oEN38cxLrr8cslr-7_trbS0wWRW3f6LTU2X677WMMVNyC7jcIoX80&_nc_ohc=g-cGdnXuOmUQ7kNvwEQv6YM&_nc_oc=AdkR74HfRePgApfwSClt-qhQnG6rLIMfzkVvCW_cbZqHmqCO2klLeAiz4VsGx_R9Bgk&_nc_zt=23&_nc_ht=scontent.fmnl9-2.fna&oh=03_Q7cD3wEte8EPf-6CSUQCQMht0Tvzt0nV5-ZVfh3LENIAn8DeVw&oe=69479DB3');"
+    >
+        <!-- The button is placed inside a container that uses justify-end and items-end to position the button in the bottom right. -->
+        <div class="relative z-10 p-4 rounded-xl">
+            <!-- Updated link to point to Page 6 -->
+            <a href="#page-6" class="btn-maroon text-xl bg-cream text-maroon hover:bg-gray-100 border border-maroon">
+                Promotional Plan
+            </a>
+        </div>
+    </section>
+
+    <!-- PAGE 6: SIMPLE BACKGROUND IMAGE SLOT with Button in Bottom Left (USING UPLOADED IMAGE) -->
+    <section 
+        id="page-6" 
+        class="w-full relative overflow-hidden min-h-screen flex items-end justify-start p-8 background-image-slot"
+        style="background-image: url('https://scontent.fmnl9-3.fna.fbcdn.net/v/t1.15752-9/583187738_2686976114969373_5580888829508726231_n.png?_nc_cat=102&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeFpAAGZi8Usycb7aPp7cvphPNmCV68ErC482YJXrwSsLgVihugs7jNWm6WBcCKCd6YhnJSvbNL8SPTJdVFQ8V7R&_nc_ohc=8mdcpI1OdTcQ7kNvwEOypjv&_nc_oc=AdnDZsgmkSgJFletUHdJPoZP1iFfilKQRSn3GzMD9SDOxXMibz2BGMB34sT05x8BAYI&_nc_zt=23&_nc_ht=scontent.fmnl9-3.fna&oh=03_Q7cD3wFkK3JmeMzMcy54il9I75e1rMh0zI8xU9WqZ99eztvYMw&oe=69479071');"
+    >
+        <!-- The button is placed inside a container that uses justify-start and items-end to position the button in the bottom left. -->
+        <div class="relative z-10 p-4 rounded-xl">
+            <!-- Updated link to point to Page 7 -->
+            <a href="#page-7" class="btn-maroon text-xl bg-cream text-maroon hover:bg-gray-100 border border-maroon">
+                Materials Needed
+            </a>
+        </div>
+    </section>
+
+    <!-- PAGE 7: FINAL PAGE - PURE BACKGROUND IMAGE (NO BUTTONS) -->
+    <section 
+        id="page-7" 
+        class="w-full relative overflow-hidden min-h-screen flex items-center justify-center background-image-slot"
+        style="background-image: url('https://scontent.fmnl9-1.fna.fbcdn.net/v/t1.15752-9/582277241_876390181409046_6657708032448950599_n.png?_nc_cat=110&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeEXd7x0m8co6fp015ygOjJh7ZPx2GQ342ftk_HYZDfjZ62ZHQXjfCitG8QAf2S8NyrWs-Fk-CLeo__6LMjC-yNT&_nc_ohc=UjtltV2o71AQ7kNvwFhOBo0&_nc_oc=Admqp6MXfek5T5Jvcv41STUIkkpHbAeqpj_kt3pwzC4dL0RZiJkNVtMyAFanSIFP-L0&_nc_zt=23&_nc_ht=scontent.fmnl9-1.fna&oh=03_Q7cD3wFcS4BprC7estTnfU6AYcYDS4wOqKHT3T7uxaE-1s1WTw&oe=69477E7D');"
+    >
+        <!-- No content or buttons here, just the background -->
+    </section>
+
+</body>
+</html>
